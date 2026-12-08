@@ -26,3 +26,6 @@ RUN ARCH="${TARGETARCH:-amd64}" \
 
 # Helm
 RUN curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
+
+# Check the installed tools as the devcontainer user before publishing.
+RUN runuser -u vscode -- sh -ec 'aws --version && kubectl version --client && eksctl version && helm version --short'

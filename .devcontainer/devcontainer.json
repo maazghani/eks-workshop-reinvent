@@ -1,6 +1,6 @@
 {
   "name": "EKS Workshop (Debian + AWS CLI)",
-  "build": { "dockerfile": "Dockerfile" },
+  "image": "ghcr.io/maazghani/eks-workshop-reinvent:latest",
   "remoteUser": "vscode",
   "containerEnv": {
     "AWS_ACCESS_KEY_ID": "${localEnv:AWS_ACCESS_KEY_ID}",
